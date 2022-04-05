@@ -79,7 +79,7 @@ For more instructions on how to compile your own AstroSchedullerGo Module (such 
 
 # Plan for the First Observation with AstroScheduller
 
-Congratulations, you have now completed all the installation, and are ready to plan for yourself. fist observation with AstroScheduller. There is a quick example that demonstrates how the package works:
+Congratulations, you have now completed all the installation, and are ready to plan for yourself. First observation with AstroScheduller. There is a quick example that demonstrates how the package works:
 
 ```python
 import astroscheduller as ash                                # Import AstroScheduller
