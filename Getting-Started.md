@@ -1,5 +1,19 @@
 # Installation
 
+## install.sh
+
+A script is available for automatically building and installing the AstroScheduller Package on Linux/MacOS, but **please note that the script has NOT BEEN FULLY TESTED on different devices and platforms at the point**.
+
+To use the script, run the following command in the terminal:
+
+``` shell
+git clone https://github.com/xiawenke/AstroScheduller.git && cd ./AstroScheduller && bash ./install.sh
+```
+
+If the script does not work properly, please continue to the following classic way of installation. 
+
+If you have problems with the script during installation (such as errors), AstroScheduller would like your help to improve the script (such as report an issue or even commit your script to the project). 
+
 ## AstroScheduller Python Package
 
 ### Prerequisites
