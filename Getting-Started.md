@@ -10,7 +10,7 @@ git clone https://github.com/xiawenke/AstroScheduller.git && cd ./AstroSchedulle
 
 If the script does not work properly, please continue to the following classic way of installation. 
 
-If you have problems with the script during installation (such as errors), AstroScheduller would like your help to improve the script (such as report an issue or even commit your script to the project). 
+In addition, AstroScheduller would like your help to improve the script (such as report an issue or even commit your script to the project). 
 
 # Installation
 
