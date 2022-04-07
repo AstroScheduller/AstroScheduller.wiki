@@ -26,10 +26,9 @@ There are several python packages are required to run the AstroScheduller are li
 
 The `Astropy` Package is not required by the AstroScheduller. However, it is highly recommended, since several AstroScheduller functions are compatible with Astropy objects (such as coordinates and time objects). 
 
+### Using pip/setup.py
 
-### Using setup.py
-
-**Since the preview version of the AstroScheduller Package is not yet published into the PyPi, `setup.py` can be used to install the package.** 
+**Since the preview version of the Package is not yet published into the PyPi, AstroScheduller can only be installed manually.** 
 
 Firstly clone the project from the Github before installing AstroScheduller with the setup.py:
 ``` shell
@@ -42,6 +41,11 @@ cd ./AstroScheduller
 ```
 
 Run the installation:
+``` shell
+pip install ./
+```
+
+If pip for the Python on the device is not working for some reason, the following command can be used instead. However, please make sure all the packages required in section [Prerequisites](#prerequisites) are installed and work properly. 
 ``` shell
 python setup.py install
 ```
